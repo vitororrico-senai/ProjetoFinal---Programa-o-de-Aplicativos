@@ -5,6 +5,227 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="@color/fundo_escuro"
     tools:context=".ui.DetalheLivroActivity">
+
+    <ImageView
+        android:id="@+id/imagemFundo"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:importantForAccessibility="no"
+        android:scaleType="centerCrop"
+        android:src="@drawable/fundo_castelo"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ScrollView
+        android:id="@+id/scrollDetalhes"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="24dp"
+            android:paddingEnd="24dp"
+            android:paddingBottom="16dp">
+
+            <ImageView
+                android:id="@+id/imagemTitulo"
+                android:layout_width="match_parent"
+                android:layout_height="130dp"
+                android:layout_marginTop="16dp"
+                android:contentDescription="@string/titulo_detalhes"
+                android:scaleType="fitCenter"
+                android:src="@drawable/titulo_detalhes" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="2dp"
+                android:layout_marginTop="8dp"
+                android:background="@color/branco" />
+
+            <LinearLayout
+                android:id="@+id/painelDetalhes"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_marginTop="20dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_painel_amarelo"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <include
+                    android:id="@+id/cardLivro"
+                    layout="@layout/item_livro"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_caixa_branca"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            style="@style/DetalheRotulo"
+                            android:text="@string/rotulo_autor" />
+
+                        <TextView
+                            android:id="@+id/textAutor"
+                            style="@style/DetalheValor"
+                            tools:text="Arsenius Jigger" />
+                    </LinearLayout>
+
+                    <View style="@style/DivisorFino" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            style="@style/DetalheRotulo"
+                            android:text="@string/rotulo_ano" />
+
+                        <TextView
+                            android:id="@+id/textAno"
+                            style="@style/DetalheValor"
+                            tools:text="1882" />
+                    </LinearLayout>
+
+                    <View style="@style/DivisorFino" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            style="@style/DetalheRotulo"
+                            android:text="@string/rotulo_secao" />
+
+                        <TextView
+                            android:id="@+id/textSecaoDetalhe"
+                            style="@style/DetalheValor"
+                            tools:text="Poções" />
+                    </LinearLayout>
+
+                    <View style="@style/DivisorFino" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            style="@style/DetalheRotulo"
+                            android:text="@string/rotulo_codigo" />
+
+                        <TextView
+                            android:id="@+id/textCodigo"
+                            style="@style/DetalheValor"
+                            tools:text="#1" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:fontFamily="monospace"
+                    android:text="@string/rotulo_prazo"
+                    android:textColor="@color/texto"
+                    android:textSize="13sp" />
+
+                <TextView
+                    android:id="@+id/textPrazo"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="monospace"
+                    android:textColor="@color/texto"
+                    android:textSize="32sp"
+                    android:textStyle="bold"
+                    tools:text="3 DIAS" />
+
+                <TextView
+                    android:id="@+id/textExplicacaoPrazo"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="monospace"
+                    android:textColor="@color/texto"
+                    android:textSize="13sp"
+                    tools:text="Livros da Seção Restrita têm prazo reduzido de 3 dias. As demais seções têm 14 dias." />
+
+                <Space
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="1" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:orientation="horizontal">
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/botaoEditar"
+                        style="@style/Widget.Material3.Button.OutlinedButton"
+                        android:layout_width="0dp"
+                        android:layout_height="52dp"
+                        android:layout_marginEnd="8dp"
+                        android:layout_weight="1"
+                        android:fontFamily="monospace"
+                        android:text="@string/botao_editar"
+                        android:textAllCaps="false"
+                        android:textColor="@color/preto"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        app:cornerRadius="8dp"
+                        app:strokeColor="@color/preto"
+                        app:strokeWidth="2dp" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/botaoExcluir"
+                        android:layout_width="0dp"
+                        android:layout_height="52dp"
+                        android:layout_marginStart="8dp"
+                        android:layout_weight="1"
+                        android:fontFamily="monospace"
+                        android:text="@string/botao_excluir"
+                        android:textAllCaps="false"
+                        android:textColor="@color/branco"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        app:backgroundTint="@color/preto"
+                        app:cornerRadius="8dp" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <ImageView
+                android:id="@+id/imagemEmblema"
+                android:layout_width="96dp"
+                android:layout_height="96dp"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="16dp"
+                android:importantForAccessibility="no"
+                android:src="@drawable/emblema_biblioteca" />
+
+        </LinearLayout>
+    </ScrollView>
 
 </androidx.constraintlayout.widget.ConstraintLayout>
