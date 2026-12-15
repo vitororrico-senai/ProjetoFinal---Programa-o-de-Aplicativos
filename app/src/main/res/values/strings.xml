@@ -1,3 +1,9 @@
 <resources>
     <string name="app_name">Biblioteca de Hogwarts</string>
+    <string name="titulo_biblioteca">Biblioteca de Hogwarts</string>
+    <string name="formato_autor_ano">%1$s, %2$d</string>
+    <string name="lista_vazia">Nenhum livro no acervo.\nToque em Novo livro para cadastrar.</string>
+    <string name="botao_novo_livro">Novo livro</string>
+    <string name="aviso_rodape">Cuidado onde clica</string>
+    <string name="erro_carregar_lista">Não foi possível carregar o acervo.</string>
 </resources>

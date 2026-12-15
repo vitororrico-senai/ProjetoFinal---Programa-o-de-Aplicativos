@@ -2,4 +2,11 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="fundo_escuro">#0B0E17</color>
+    <color name="branco">#FFFFFF</color>
+    <color name="preto">#111111</color>
+    <color name="amarelo">#FADC86</color>
+    <color name="texto">#111111</color>
+    <color name="texto_secundario">#3D3D3D</color>
+    <color name="erro">#B3261E</color>
 </resources>
