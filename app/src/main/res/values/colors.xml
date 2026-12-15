@@ -9,4 +9,5 @@
     <color name="texto">#111111</color>
     <color name="texto_secundario">#3D3D3D</color>
     <color name="erro">#B3261E</color>
+    <color name="texto_dica">#6B5C3A</color>
 </resources>

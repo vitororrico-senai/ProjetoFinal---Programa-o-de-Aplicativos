@@ -7,7 +7,7 @@
     <string name="aviso_rodape">Cuidado onde clica</string>
     <string name="erro_carregar_lista">Não foi possível carregar o acervo.</string>
 
-    <!-- Formulário -->
+
     <string name="rotulo_titulo">Título</string>
     <string name="rotulo_autor">Autor</string>
     <string name="rotulo_ano">Ano</string>
