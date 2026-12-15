@@ -1,15 +1,35 @@
-*.iml
-.gradle
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
-.DS_Store
-/build
-/captures
+# Build e Gradle
+.gradle/
+/build/
+/app/build/
+.kotlin/
 .externalNativeBuild
 .cxx
+
+# Configuração local da máquina
 local.properties
+
+# Arquivos da IDE
+.idea/
+*.iml
+
+# APKs e pacotes gerados
+*.apk
+*.aab
+*.ap_
+*.dex
+/release/
+/debug/
+
+# Capturas e logs do Android Studio
+/captures/
+*.log
+*.hprof
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Outros editores
+.vscode/
