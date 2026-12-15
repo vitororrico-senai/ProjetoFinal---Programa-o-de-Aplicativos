@@ -7,7 +7,6 @@
     <string name="aviso_rodape">Cuidado onde clica</string>
     <string name="erro_carregar_lista">Não foi possível carregar o acervo.</string>
 
-
     <string name="rotulo_titulo">Título</string>
     <string name="rotulo_autor">Autor</string>
     <string name="rotulo_ano">Ano</string>
@@ -21,6 +20,22 @@
     <string name="erro_salvar">Não foi possível salvar o livro.</string>
     <string name="erro_carregar_livro">Não foi possível carregar o livro.</string>
     <string name="livro_nao_encontrado">Livro não encontrado no acervo.</string>
+
+    <string name="titulo_detalhes">Detalhes do livro</string>
+    <string name="rotulo_codigo">Código no acervo</string>
+    <string name="formato_codigo">#%1$d</string>
+    <string name="rotulo_prazo">PRAZO DE EMPRÉSTIMO</string>
+    <string name="formato_prazo">%1$d DIAS</string>
+    <string name="formato_explicacao_prazo">Livros da Seção Restrita têm prazo reduzido de %1$d dias. As demais seções têm %2$d dias.</string>
+    <string name="botao_editar">Editar</string>
+    <string name="botao_excluir">Excluir</string>
+
+    <string name="titulo_confirmar_exclusao">Remover do acervo?</string>
+    <string name="mensagem_confirmar_exclusao">Tem certeza que deseja excluir este livro? Essa ação não pode ser desfeita.</string>
+    <string name="botao_cancelar">Cancelar</string>
+    <string name="botao_confirmar_exclusao">Sim, excluir</string>
+    <string name="sucesso_exclusao">Livro removido do acervo.</string>
+    <string name="erro_excluir">Não foi possível excluir o livro.</string>
 
 
 </resources>
