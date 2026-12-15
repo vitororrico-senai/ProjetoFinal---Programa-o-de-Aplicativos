@@ -119,7 +119,8 @@
 
                     <Spinner
                         android:id="@+id/spinnerSecao"
-                        style="@style/Campo" />
+                        style="@style/Campo"
+                        android:popupBackground="@drawable/bg_campo" />
 
                 </LinearLayout>
             </com.google.android.material.card.MaterialCardView>
