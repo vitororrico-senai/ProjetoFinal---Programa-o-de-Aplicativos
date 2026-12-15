@@ -9,6 +9,8 @@ import androidx.core.view.WindowCompat;
 import androidx.core.view.WindowInsetsCompat;
 
 import com.example.bibliotecadehogwarts.R;
+import com.example.bibliotecadehogwarts.data.LivroDao;
+import com.example.bibliotecadehogwarts.model.Livro;
 
 public class MainActivity extends AppCompatActivity {
 
