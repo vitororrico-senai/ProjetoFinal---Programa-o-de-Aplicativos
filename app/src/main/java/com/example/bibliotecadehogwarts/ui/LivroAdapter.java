@@ -82,7 +82,9 @@ public class LivroAdapter extends RecyclerView.Adapter<LivroAdapter.LivroViewHol
             textSecao.setBackgroundTintList(ColorStateList.valueOf(corFundo));
             textSecao.setTextColor(corTexto);
 
-            itemView.setOnClickListener(v -> listener.onLivroClick(livro));
+            if (listener != null) {
+                itemView.setOnClickListener(v -> listener.onLivroClick(livro));
+            }
         }
     }
 }
